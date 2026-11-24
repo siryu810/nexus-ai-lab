@@ -73,3 +73,15 @@ footer p {
     letter-spacing: 1px;
     margin-bottom: 12px;
 }
+.values-list {
+    list-style: none;
+    padding: 0;
+}
+
+.values-list li {
+    padding: 12px 16px;
+    margin-top: 10px;
+    background: #0f172a;
+    border-left: 3px solid #38bdf8;
+    border-radius: 4px;
+}
