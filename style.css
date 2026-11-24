@@ -100,4 +100,27 @@ footer p {
 
 .detail-card p {
     font-size: 16px;
+#research {
+    margin-top: 60px;
+}
+}
+.research-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.research-card {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 24px;
+}
+
+.research-card h3 {
+    color: #38bdf8;
+}
+
+.research-card p {
+    font-size: 14px;
 }
