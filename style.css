@@ -44,3 +44,22 @@ nav a {
 nav a:hover {
     color: #38bdf8;
 }
+#about {
+    margin-top: 60px;
+    padding: 30px;
+    background: #1e293b;
+    border-left: 4px solid #38bdf8;
+    border-radius: 8px;
+}
+
+footer {
+    background: #020617;
+    text-align: center;
+    padding: 24px;
+    color: #94a3b8;
+}
+
+footer p {
+    font-size: 14px;
+    margin: 4px;
+}
