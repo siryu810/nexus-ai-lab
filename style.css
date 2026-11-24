@@ -63,3 +63,13 @@ footer p {
     font-size: 14px;
     margin: 4px;
 }
+.project-status {
+    display: inline-block;
+    background: #0c4a6e;
+    color: #7dd3fc;
+    font-size: 12px;
+    padding: 4px 12px;
+    border-radius: 20px;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+}
