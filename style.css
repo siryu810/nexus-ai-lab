@@ -1,7 +1,11 @@
 body {
     margin: 0;
     font-family: sans-serif;
+<<<<<<< HEAD
     background: #020617;
+=======
+    background: #111827;
+>>>>>>> feature/design
     color: #e2e8f0;
     line-height: 1.8;
 }
